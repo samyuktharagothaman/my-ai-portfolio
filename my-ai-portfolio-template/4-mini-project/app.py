@@ -10,7 +10,7 @@ from dotenv import load_dotenv
 from groq import APIError, Groq
 
 
-MODEL_NAME = "llama-3.3-70b-versatile"
+MODEL_NAME = "openai/gpt-oss-120b"
 REQUIRED_COLUMNS = [
     "sku",
     "product_name",
