@@ -1,0 +1,101 @@
+sku,product_name,supplier,stock_on_hand,avg_daily_sales,lead_time_days,unit_cost
+SKU-0001,Wireless Mouse,Delta Electronics,332,4.34,25,6930.11
+SKU-0002,USB-C Cable,Global Components,119,5.31,5,16941.73
+SKU-0003,Bluetooth Keyboard,Vertex Solutions,461,19.32,20,10591.4
+SKU-0004,Laptop Stand,CoreTech Wholesale,20,3.73,9,12670.98
+SKU-0005,LED Desk Lamp,FutureGear Pvt Ltd,18,19.86,24,16273.37
+SKU-0006,External SSD 1TB,PrimeTech Imports,284,14.97,16,14762.45
+SKU-0007,HDMI Adapter,CoreTech Wholesale,419,30.49,26,20160.04
+SKU-0008,Webcam HD,FutureGear Pvt Ltd,362,15.08,10,3950.33
+SKU-0009,Power Bank 20000mAh,PrimeTech Imports,495,26.84,5,2386.69
+SKU-0010,Noise Cancelling Headphones,Brightline Supplies,54,12.88,13,15122.87
+SKU-0011,Ethernet Cable,Evergreen Traders,418,2.0,16,13440.49
+SKU-0012,Portable Speaker,Nova Supply Co.,477,13.56,19,7382.47
+SKU-0013,Phone Charger,Apex Distributors,326,21.84,29,9088.75
+SKU-0014,Monitor 24-inch,Evergreen Traders,103,24.81,3,16556.99
+SKU-0015,Mechanical Keyboard,Nova Supply Co.,400,10.48,4,21393.79
+SKU-0016,Cooling Pad,Apex Distributors,448,3.98,10,11376.25
+SKU-0017,USB Hub,Delta Electronics,432,13.09,13,8930.12
+SKU-0018,Smartphone Case,Global Components,348,9.71,23,16227.28
+SKU-0019,Screen Protector,Vertex Solutions,316,22.41,19,18248.49
+SKU-0020,Rechargeable Batteries,CoreTech Wholesale,88,16.45,10,24738.87
+SKU-0021,Wireless Mouse,Global Components,332,24.24,9,17139.01
+SKU-0022,USB-C Cable,Vertex Solutions,436,27.01,3,5784.02
+SKU-0023,Bluetooth Keyboard,CoreTech Wholesale,21,28.27,14,6748.44
+SKU-0024,Laptop Stand,FutureGear Pvt Ltd,113,32.0,20,21918.46
+SKU-0025,LED Desk Lamp,PrimeTech Imports,166,7.84,17,9936.13
+SKU-0026,External SSD 1TB,Brightline Supplies,473,22.68,6,6677.14
+SKU-0027,HDMI Adapter,Evergreen Traders,131,26.2,19,6623.83
+SKU-0028,Webcam HD,PrimeTech Imports,304,15.28,20,10030.06
+SKU-0029,Power Bank 20000mAh,Brightline Supplies,117,34.91,6,12774.94
+SKU-0030,Noise Cancelling Headphones,Evergreen Traders,51,26.57,29,2808.0
+SKU-0031,Ethernet Cable,Nova Supply Co.,326,6.02,23,10597.34
+SKU-0032,Portable Speaker,Apex Distributors,37,13.77,21,24903.33
+SKU-0033,Phone Charger,Delta Electronics,275,9.17,19,21529.93
+SKU-0034,Monitor 24-inch,Global Components,10,23.97,5,17066.63
+SKU-0035,Mechanical Keyboard,Apex Distributors,279,26.41,26,16050.97
+SKU-0036,Cooling Pad,Delta Electronics,62,10.63,7,11384.06
+SKU-0037,USB Hub,Global Components,493,25.41,25,6639.97
+SKU-0038,Smartphone Case,Vertex Solutions,261,26.79,18,22822.25
+SKU-0039,Screen Protector,CoreTech Wholesale,450,22.07,28,16000.82
+SKU-0040,Rechargeable Batteries,FutureGear Pvt Ltd,316,7.36,13,19080.58
+SKU-0041,Wireless Mouse,PrimeTech Imports,281,33.4,18,22968.45
+SKU-0042,USB-C Cable,CoreTech Wholesale,311,11.68,2,2863.3
+SKU-0043,Bluetooth Keyboard,FutureGear Pvt Ltd,190,30.82,28,20183.86
+SKU-0044,Laptop Stand,PrimeTech Imports,127,2.5,30,14216.37
+SKU-0045,LED Desk Lamp,Brightline Supplies,45,3.46,17,20414.38
+SKU-0046,External SSD 1TB,Evergreen Traders,394,18.88,6,3275.16
+SKU-0047,HDMI Adapter,Nova Supply Co.,248,33.17,7,6681.54
+SKU-0048,Webcam HD,Apex Distributors,451,21.43,8,23228.17
+SKU-0049,Power Bank 20000mAh,Evergreen Traders,391,25.68,8,17845.25
+SKU-0050,Noise Cancelling Headphones,Nova Supply Co.,209,34.83,22,9382.51
+SKU-0051,Ethernet Cable,Apex Distributors,465,18.36,5,6254.05
+SKU-0052,Portable Speaker,Delta Electronics,37,12.16,20,13881.49
+SKU-0053,Phone Charger,Global Components,306,8.1,4,17717.94
+SKU-0054,Monitor 24-inch,Vertex Solutions,35,8.4,30,857.97
+SKU-0055,Mechanical Keyboard,CoreTech Wholesale,174,2.94,9,7016.05
+SKU-0056,Cooling Pad,Global Components,253,7.89,6,18104.56
+SKU-0057,USB Hub,Vertex Solutions,456,20.2,17,6131.71
+SKU-0058,Smartphone Case,CoreTech Wholesale,247,28.36,8,2426.07
+SKU-0059,Screen Protector,FutureGear Pvt Ltd,342,15.37,15,10321.72
+SKU-0060,Rechargeable Batteries,PrimeTech Imports,447,25.65,23,16362.38
+SKU-0061,Wireless Mouse,Brightline Supplies,335,3.9,14,18225.72
+SKU-0062,USB-C Cable,Evergreen Traders,414,30.23,9,4850.38
+SKU-0063,Bluetooth Keyboard,PrimeTech Imports,279,15.98,15,4648.44
+SKU-0064,Laptop Stand,Brightline Supplies,241,9.12,4,11120.03
+SKU-0065,LED Desk Lamp,Evergreen Traders,446,30.03,5,1335.91
+SKU-0066,External SSD 1TB,Nova Supply Co.,281,29.34,4,23164.7
+SKU-0067,HDMI Adapter,Apex Distributors,439,8.66,15,12179.61
+SKU-0068,Webcam HD,Delta Electronics,114,30.33,30,1536.49
+SKU-0069,Power Bank 20000mAh,Global Components,199,0.57,14,6685.19
+SKU-0070,Noise Cancelling Headphones,Apex Distributors,406,27.59,11,10618.46
+SKU-0071,Ethernet Cable,Delta Electronics,495,25.7,27,13927.53
+SKU-0072,Portable Speaker,Global Components,372,17.29,8,7470.44
+SKU-0073,Phone Charger,Vertex Solutions,500,2.52,25,13589.22
+SKU-0074,Monitor 24-inch,CoreTech Wholesale,387,11.32,3,14635.63
+SKU-0075,Mechanical Keyboard,FutureGear Pvt Ltd,262,32.22,18,3999.01
+SKU-0076,Cooling Pad,PrimeTech Imports,496,18.02,29,4706.69
+SKU-0077,USB Hub,CoreTech Wholesale,309,2.84,29,5937.46
+SKU-0078,Smartphone Case,FutureGear Pvt Ltd,66,32.99,20,6211.92
+SKU-0079,Screen Protector,PrimeTech Imports,309,1.87,4,10524.18
+SKU-0080,Rechargeable Batteries,Brightline Supplies,303,20.0,12,23372.55
+SKU-0081,Wireless Mouse,Evergreen Traders,109,23.61,12,6024.25
+SKU-0082,USB-C Cable,Nova Supply Co.,207,5.02,22,7552.43
+SKU-0083,Bluetooth Keyboard,Apex Distributors,166,32.55,4,307.19
+SKU-0084,Laptop Stand,Evergreen Traders,323,34.95,5,1901.02
+SKU-0085,LED Desk Lamp,Nova Supply Co.,114,17.95,6,23336.49
+SKU-0086,External SSD 1TB,Apex Distributors,456,2.87,9,9285.46
+SKU-0087,HDMI Adapter,Delta Electronics,85,15.62,19,17610.73
+SKU-0088,Webcam HD,Global Components,318,34.44,27,16375.36
+SKU-0089,Power Bank 20000mAh,Vertex Solutions,9,23.54,19,7537.02
+SKU-0090,Noise Cancelling Headphones,CoreTech Wholesale,344,4.07,30,3422.21
+SKU-0091,Ethernet Cable,Global Components,64,31.2,25,13864.1
+SKU-0092,Portable Speaker,Vertex Solutions,144,10.22,8,17961.48
+SKU-0093,Phone Charger,CoreTech Wholesale,109,24.22,29,6654.8
+SKU-0094,Monitor 24-inch,FutureGear Pvt Ltd,255,9.16,29,1341.16
+SKU-0095,Mechanical Keyboard,PrimeTech Imports,329,15.11,10,1173.86
+SKU-0096,Cooling Pad,Brightline Supplies,175,27.1,22,24496.46
+SKU-0097,USB Hub,Evergreen Traders,87,26.07,19,17663.76
+SKU-0098,Smartphone Case,PrimeTech Imports,292,0.83,4,23630.39
+SKU-0099,Screen Protector,Brightline Supplies,358,31.69,19,973.0
+SKU-0100,Rechargeable Batteries,Evergreen Traders,194,20.6,6,10787.43
